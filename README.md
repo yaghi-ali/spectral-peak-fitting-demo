@@ -1,4 +1,4 @@
-# Spectral peak fitting — OptiIA Consulting
+# Spectral peak fitting
 
 Resolve two overlapping spectral lines with a joint Gaussian model and linear background.
 
@@ -34,5 +34,3 @@ Four automated tests check analytical/noiseless references, independent inputs o
 ## Applications
 
 Scientific data analysis, numerical optics and Python automation for research workflows. This example is independent of the other projects in the [portfolio](https://github.com/yaghi-ali).
-
-OptiIA Consulting · contact@optiia-consulting.fr · https://www.optiia-consulting.fr
